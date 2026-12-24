@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>404 — Página no encontrada · ajgutierrez.cv</title>
+<meta name="robots" content="noindex, follow">
+<meta name="theme-color" content="#E6F2EA">
+
+<script>
+(function(){
+  try {
+    var stored = localStorage.getItem('ajg-theme');
+    var system = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    var theme = stored || system;
+    if (theme === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+  } catch(e) {}
+})();
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --paper:#E6F2EA; --ink:#14201A; --ink-2:#2D3C34; --muted:#4E6357;
+    --rule:#C6DDD0; --rule-soft:#D8E8DF; --surface:#F4FAF6;
+    --forest:#1B4A37; --forest-hover:#143B2B; --ochre:#8A6208;
+  }
+  html[data-theme="dark"]{
+    --paper:#0c3b2e; --ink:#eef4f1; --ink-2:#d7e6df; --muted:#b7cec5;
+    --rule:rgba(238,244,241,.18); --rule-soft:rgba(238,244,241,.10); --surface:#124737;
+    --forest:#34d399; --forest-hover:#6ee7b7; --ochre:#f5cc45;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{height:100%}
+  body{
+    min-height:100%;
+    font-family:'Inter',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+    background:var(--paper);color:var(--ink);
+    display:flex;flex-direction:column;
+    -webkit-font-smoothing:antialiased;
+    background-image:radial-gradient(circle at 1px 1px, rgba(20,32,26,0.05) 1px, transparent 0);
+    background-size:24px 24px;
+    transition:background-color 0.3s ease, color 0.3s ease;
+  }
+  html[data-theme="dark"] body{
+    background-image:radial-gradient(circle at 1px 1px, rgba(238,244,241,0.04) 1px, transparent 0);
+  }
+  a{color:var(--forest);text-decoration:none}
+  a:hover{text-decoration:underline}
+
+  header{
+    display:flex;justify-content:space-between;align-items:center;
+    padding:1.25rem 1.5rem;max-width:1000px;width:100%;margin:0 auto;
+  }
+  .brand{
+    font-family:'Inter',sans-serif;font-weight:700;font-size:1.05rem;
+    color:var(--ink);letter-spacing:-0.01em;
+  }
+  .brand-dot{color:var(--ochre)}
+  .brand:hover{text-decoration:none;color:var(--forest)}
+
+  .theme-toggle{
+    display:flex;align-items:center;justify-content:center;
+    width:36px;height:36px;border-radius:999px;
+    border:1px solid var(--rule);background:var(--surface);color:var(--muted);
+    cursor:pointer;transition:all 0.18s ease;
+  }
+  .theme-toggle:hover{border-color:var(--forest);color:var(--forest)}
+  .theme-toggle svg{width:16px;height:16px}
+  .theme-toggle .icon-sun{display:none}
+  .theme-toggle .icon-moon{display:block}
+  html[data-theme="dark"] .theme-toggle .icon-sun{display:block}
+  html[data-theme="dark"] .theme-toggle .icon-moon{display:none}
+
+  main{
+    flex:1;display:flex;align-items:center;justify-content:center;
+    padding:2rem 1.5rem;
+  }
+  .error-wrap{max-width:640px;width:100%;text-align:left}
+
+  .chapter-label{
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    font-size:0.72rem;font-weight:500;letter-spacing:0.12em;
+    text-transform:uppercase;color:var(--muted);
+    display:flex;align-items:center;gap:0.5rem;margin-bottom:1.5rem;
+  }
+  .chapter-label .num{color:var(--ochre);font-weight:600}
+  .chapter-label .sep{color:var(--rule)}
+
+  .error-code{
+    font-size:clamp(5rem,15vw,9rem);
+    font-weight:700;letter-spacing:-0.04em;line-height:0.9;
+    color:var(--ink);margin-bottom:1.5rem;
+  }
+  .error-code em{font-style:normal;font-weight:400;color:var(--ochre)}
+
+  .error-title{
+    font-size:clamp(1.5rem,3vw,2rem);
+    font-weight:700;letter-spacing:-0.02em;line-height:1.2;
+    color:var(--ink);margin-bottom:1rem;
+  }
+  .error-desc{
+    font-size:1rem;color:var(--ink-2);max-width:52ch;line-height:1.65;
+    margin-bottom:2rem;
+  }
+
+  .error-actions{display:flex;flex-wrap:wrap;gap:0.5rem;margin-bottom:2rem}
+  .btn{
+    display:inline-flex;align-items:center;gap:0.4rem;
+    padding:0.65rem 1.1rem;border-radius:10px;
+    font-size:0.88rem;font-weight:500;
+    border:1px solid var(--rule);color:var(--ink);background:var(--surface);
+    transition:all 0.18s ease;
+  }
+  .btn:hover{border-color:var(--forest);color:var(--forest);text-decoration:none}
+  .btn.primary{background:var(--forest);color:var(--paper);border-color:var(--forest)}
+  .btn.primary:hover{background:var(--forest-hover);border-color:var(--forest-hover);color:var(--paper)}
+
+  .rule{height:1px;background:var(--rule);margin:2rem 0;border:none}
+
+  .quick-links{
+    display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));
+    gap:0.5rem;
+  }
+  .quick-link{
+    display:flex;align-items:center;gap:0.5rem;
+    padding:0.6rem 0.75rem;
+    border:1px solid var(--rule);border-radius:10px;
+    background:var(--surface);
+    font-size:0.82rem;font-weight:500;color:var(--ink);
+    transition:all 0.15s ease;
+  }
+  .quick-link:hover{border-color:var(--forest);color:var(--forest);text-decoration:none}
+  .quick-link .dot{width:6px;height:6px;border-radius:50%;background:var(--forest);flex-shrink:0}
+  .quick-link .ext{margin-left:auto;font-size:0.75em;opacity:0.55}
+
+  footer{
+    padding:1.5rem;text-align:center;
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    font-size:0.68rem;color:var(--muted);letter-spacing:0.06em;
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    *{transition-duration:0.01ms!important;animation-duration:0.01ms!important}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <a class="brand" href="https://www.ajgutierrez.cv/">Alfredo Gutiérrez<span class="brand-dot">.</span></a>
+  <button class="theme-toggle" id="themeToggle" type="button" aria-label="Cambiar tema de color" title="Cambiar tema">
+    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <circle cx="12" cy="12" r="4"/>
+      <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+    </svg>
+    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+    </svg>
+  </button>
+</header>
+
+<main>
+  <div class="error-wrap">
+    <div class="chapter-label">
+      <span class="num">404</span><span class="sep">/</span><span>Página no encontrada</span>
+    </div>
+
+    <div class="error-code">4<em>0</em>4</div>
+
+    <h1 class="error-title">Esta página no existe.</h1>
+    <p class="error-desc">
+      Puede que el enlace esté roto, que la URL tenga un error de escritura o que el contenido se haya movido.
+      Todo lo que buscas vive en la página principal y en las secciones del sitio.
+    </p>
+
+    <div class="error-actions">
+      <a class="btn primary" href="https://www.ajgutierrez.cv/">Ir al inicio</a>
+      <a class="btn" href="https://www.ajgutierrez.cv/publications.html">Publicaciones</a>
+      <a class="btn" href="https://www.ajgutierrez.cv/projects.html">Proyectos</a>
+    </div>
+
+    <hr class="rule">
+
+    <div class="quick-links">
+      <a class="quick-link" href="https://www.ajgutierrez.cv/"><span class="dot"></span>Inicio</a>
+      <a class="quick-link" href="https://www.ajgutierrez.cv/publications.html"><span class="dot"></span>Publicaciones</a>
+      <a class="quick-link" href="https://www.ajgutierrez.cv/people.html"><span class="dot"></span>Personas</a>
+      <a class="quick-link" href="https://www.ajgutierrez.cv/dissemination.html"><span class="dot"></span>Divulgación</a>
+      <a class="quick-link" href="https://www.ajgutierrez.cv/suite-ludica.html"><span class="dot"></span>Suite Lúdica</a>
+      <a class="quick-link" href="https://frexus.dev/recursos/" target="_blank" rel="noopener noreferrer"><span class="dot"></span>Recursos <span class="ext">↗</span></a>
+    </div>
+  </div>
+</main>
+
+<footer>© 2026 · ajgutierrez.cv</footer>
+
+<script>
+(function(){
+  var btn = document.getElementById('themeToggle');
+  if (!btn) return;
+  btn.addEventListener('click', function(){
+    var cur = document.documentElement.getAttribute('data-theme') === 'dark';
+    var nextDark = !cur;
+    if (nextDark) document.documentElement.setAttribute('data-theme', 'dark');
+    else document.documentElement.removeAttribute('data-theme');
+    try { localStorage.setItem('ajg-theme', nextDark ? 'dark' : 'light'); } catch(e) {}
+    var meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.setAttribute('content', nextDark ? '#0c3b2e' : '#E6F2EA');
+  });
+})();
+</script>
+
+</body>
+</html>
