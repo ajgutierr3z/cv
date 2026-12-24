@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
+  <!-- Home -->
+  <url>
+    <loc>https://www.ajgutierrez.cv/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://www.ajgutierrez.cv/assets/img/perfil.jpg</image:loc>
+      <image:title>Alfredo de Jesús Gutiérrez Gómez</image:title>
+      <image:caption>Profesor e Investigador en la Universidad Tecnológica de Tabasco</image:caption>
+    </image:image>
+  </url>
+
+  <!-- Suite Lúdica (proyecto insignia) -->
+  <url>
+    <loc>https://www.ajgutierrez.cv/suite-ludica.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.ajgutierrez.cv/assets/img/suite/juega.png</image:loc>
+      <image:title>Motor Lúdico de Aprendizaje (Wordsearch)</image:title>
+      <image:caption>Captura del Motor Lúdico de Aprendizaje en frexus.dev</image:caption>
+    </image:image>
+  </url>
+
+  <!-- Publicaciones -->
+  <url>
+    <loc>https://www.ajgutierrez.cv/publications.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Personas y colaboración -->
+  <url>
+    <loc>https://www.ajgutierrez.cv/people.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Divulgación -->
+  <url>
+    <loc>https://www.ajgutierrez.cv/dissemination.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Colaboración -->
+  <url>
+    <loc>https://www.ajgutierrez.cv/colaboracion.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+</urlset>
